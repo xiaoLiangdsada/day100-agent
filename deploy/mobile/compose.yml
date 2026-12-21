@@ -1,0 +1,30 @@
+# Isolated LAN demo. The default demo account always uses Mock.
+x-demo: &demo
+  env_file: !override [.local/phone/.env]
+  restart: "no"
+  image: day100-phone-backend:local
+
+services:
+  postgres:
+    restart: "no"
+  redis:
+    restart: "no"
+  backend:
+    <<: *demo
+    environment:
+      ADMIN_ORIGINS: http://127.0.0.1:8103,http://localhost:8103
+      STAFF_COOKIE: day100_mobile_console
+  celery-worker:
+    <<: *demo
+  celery-beat:
+    <<: *demo
+  frontend:
+    image: day100-phone-frontend:local
+    restart: "no"
+  nginx:
+    restart: "no"
+    ports: !override ["${BIND_HOST:?}:8101:80","127.0.0.1:8103:82"]
+    volumes: !override
+      - ./.local/phone/download:/opt/day100:ro
+      - ./deploy/nginx:/etc/nginx/day100:ro
+      - ./deploy/mobile/nginx.conf:/etc/nginx/conf.d/default.conf:ro

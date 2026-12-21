@@ -1,0 +1,257 @@
+.pocket:has(.wizard) .dock,
+html[data-keyboard] .wizard-footer {
+  display: none;
+}
+.pocket .wizard {
+  padding: 16px;
+}
+.pocket .wizard .steps {
+  margin: 0 0 12px;
+}
+.pocket .wizard h1 {
+  margin: 2px 0 8px;
+  font-size: clamp(17px, 4.65vw, 21px);
+}
+.pocket .wizard .stack {
+  gap: 12px;
+}
+.pocket .wizard .directions {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 14px 0 8px;
+  gap: 9px;
+}
+.pocket .wizard .directions button {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  gap: 6px 8px;
+  align-content: start;
+  align-items: center;
+  min-width: 0;
+  padding: 12px 10px;
+}
+.pocket .wizard .directions h3 {
+  font-size: 15px;
+}
+.pocket .wizard .directions svg {
+  width: 20px;
+  margin: 0;
+}
+.pocket .wizard .directions p {
+  grid-column: 1/-1;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.pocket .wizard .directions button:last-child:nth-child(odd) {
+  grid-column: 1/-1;
+}
+.pocket .wizard-footer {
+  position: fixed;
+  z-index: 18;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: var(--app-width);
+  border-top: 1px solid var(--line);
+  padding: 12px 18px calc(12px + var(--safe-bottom));
+  background: var(--paper);
+}
+.pocket .wizard-footer button {
+  min-height: 44px;
+  flex-shrink: 0;
+}
+.pocket .wizard-footer button[type='submit'] {
+  min-width: 43%;
+}
+.pocket .wizard .fit-setup {
+  gap: 8px;
+  padding: 0;
+  background: transparent;
+}
+.pocket .wizard .two {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.pocket .wizard label {
+  gap: 4px;
+  min-width: 0;
+}
+.pocket .wizard input,
+.pocket .wizard select {
+  min-width: 0;
+  max-width: 100%;
+  height: 44px;
+  padding: 7px 10px;
+}
+.pocket .wizard .fit-matching,
+.pocket .wizard .fit-setup p,
+.time-note {
+  font-size: 12px;
+  line-height: 1.45;
+}
+.level-field {
+  display: grid;
+  gap: 8px;
+}
+.pocket .level-field .chip {
+  font-size: 13px;
+  min-height: 36px;
+  padding: 5px 10px;
+}
+.pocket .level-field .chip[aria-pressed='true'] {
+  background: var(--soft);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.goal-more summary,
+.task-lesson summary {
+  font-size: 14px;
+  color: var(--accent);
+  cursor: pointer;
+  padding: 6px 0;
+}
+.goal-more[open] > :not(summary) {
+  margin-top: 10px;
+}
+.assistant-wait h1 {
+  font-size: 21px;
+}
+.assistant-wait .mark {
+  width: 48px;
+  height: 48px;
+}
+.lesson-video {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+  aspect-ratio: 16/9;
+  object-fit: contain;
+  background: #102e27;
+  border-radius: 12px;
+}
+.task-lesson {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--paper);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.coach-response .task-lesson {
+  background: var(--subtle);
+}
+.lesson-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+}
+.lesson-head small {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 400;
+}
+.task-lesson h3 {
+  font-size: 17px;
+}
+.task-lesson select {
+  min-width: 0;
+  width: 100%;
+}
+.task-lesson ol {
+  list-style: decimal;
+  padding-left: 1.45em;
+}
+.task-lesson li::marker {
+  color: var(--accent);
+  font-weight: 600;
+}
+.task-lesson li + li {
+  margin-top: 6px;
+}
+.task-lesson .lesson-caution {
+  background: var(--soft);
+  color: var(--ink);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.task-lesson .reading-text {
+  font-size: 14px;
+}
+@media (max-height: 710px) {
+  .pocket .wizard .directions button {
+    padding: 8px;
+  }
+  .pocket .wizard .stack {
+    gap: 8px;
+  }
+}
+
+.thread-bar,
+.thread-item {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 14px;
+}
+.thread-bar {
+  justify-content: space-between;
+  margin: 0 0 10px;
+  color: var(--accent);
+}
+.thread-bar button,
+.thread-item button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 42px;
+  flex-shrink: 0;
+}
+.thread-item {
+  border-bottom: 1px solid var(--line);
+  padding: 8px 0;
+}
+.thread-item button:first-child,
+.thread-bar button:first-child {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+.thread-bar span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.thread-item button:first-child {
+  overflow-wrap: anywhere;
+}
+.thread-item button[aria-pressed='true'] {
+  font-weight: 600;
+  color: var(--accent);
+}
+.coach-response > .reply {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.coach-grid:has(.assistant-wait) .coach-empty {
+  padding: 0;
+}
+.coach-grid .assistant-wait {
+  box-shadow: none;
+  padding: 10px 0;
+  text-align: left;
+  margin-top: 15px;
+}
+.coach-grid .assistant-wait .mark {
+  display: none;
+}
+.coach-response .task-lesson {
+  scroll-margin-bottom: 235px;
+}

@@ -1,0 +1,231 @@
+[
+  {
+    "key": "english-letters",
+    "title": "英语入门 · 字母名和发音",
+    "category": "英语",
+    "tags": "字母 发音 拼读 音标 入门 abc",
+    "steps": [
+      [
+        "字母名和单词里的音",
+        "A  ·  B  ·  C",
+        "字母表里，先听三个字母的名字。A. B. C. 跟着读一遍。"
+      ],
+      [
+        "名字一样，发音会变",
+        "A   →   apple  /  cake",
+        "听两个词。Apple. Cake. 字母 A 在这两个词里发音不一样。"
+      ],
+      [
+        "短音练习",
+        "cat   ·   hat   ·   map",
+        "先听，再跟读。Cat. Hat. Map. 三个词中间都有同一个短音。"
+      ],
+      [
+        "长音练习",
+        "cake   ·   name   ·   late",
+        "再试一组。Cake. Name. Late. 这次听起来像字母 A 的名字。"
+      ],
+      [
+        "暂停，自己试一次",
+        "cat   /   cake",
+        "暂停视频，先读左边，再读右边。然后对照。Cat. Cake."
+      ]
+    ]
+  },
+  {
+    "key": "english-phonics",
+    "title": "英语拼读 · 从 cat 到 map",
+    "category": "英语",
+    "tags": "拼读 音素 自然拼读 读音 辅音 元音",
+    "steps": [
+      [
+        "一个辅音，一个元音，再一个辅音",
+        "c  ·  a  ·  t",
+        "今天把三个字母拼在一起。先听完整的词。Cat."
+      ],
+      [
+        "保持中间的短音",
+        "cat   →   bat",
+        "换掉第一个音。Cat. Bat. 注意嘴唇在第二个词开头先闭合。"
+      ],
+      [
+        "再换末尾的音",
+        "bat   →   bag",
+        "开头不变，听最后的音。Bat. Bag. 交替读一遍。"
+      ],
+      [
+        "暂停，尝试自己拼读",
+        "map   ·   mat   ·   mad",
+        "先自己试读。再听一遍。Map. Mat. Mad."
+      ]
+    ]
+  },
+  {
+    "key": "english-greeting",
+    "title": "英语口语 · 第一次自我介绍",
+    "category": "英语",
+    "tags": "口语 交流 介绍 对话 打招呼 问候 日常",
+    "steps": [
+      [
+        "开口打招呼",
+        "Hi, I’m Alex.",
+        "先打招呼，再说名字。Hi, I am Alex. 自然一点可以这样说。Hi, I’m Alex."
+      ],
+      [
+        "问对方的名字",
+        "What’s your name?",
+        "换你来问。What is your name? 连起来读。What’s your name?"
+      ],
+      [
+        "回应对方",
+        "Nice to meet you.",
+        "听到名字后，可以说。Nice to meet you. 对方可以回答。Nice to meet you, too."
+      ],
+      [
+        "暂停，用自己的名字练习",
+        "Hi, I’m …",
+        "现在用自己的名字，打招呼，再提问。Hi, I’m Alex. What’s your name?"
+      ]
+    ]
+  },
+  {
+    "key": "english-listening",
+    "title": "英语听力 · 听出时间和地点",
+    "category": "英语",
+    "tags": "听力 听写 跟读 英语听力 数字 时间",
+    "steps": [
+      [
+        "第一遍，先听不看答案",
+        "When?     Where?",
+        "留意时间和地点。Let’s meet at nine in the library."
+      ],
+      [
+        "第二遍，抓住时间",
+        "at nine",
+        "时间是九点。At nine. 听完整句子。Let’s meet at nine in the library."
+      ],
+      [
+        "第三遍，补足地点",
+        "in the library",
+        "地点是图书馆。In the library."
+      ],
+      [
+        "分段跟读",
+        "Let’s meet at nine\\nin the library.",
+        "先跟读前半句。Let’s meet at nine. 再接上地点。In the library. 最后来一遍。Let’s meet at nine in the library."
+      ]
+    ]
+  },
+  {
+    "key": "english-words",
+    "title": "英语词汇 · 用短句记三个动词",
+    "category": "英语",
+    "tags": "词汇 单词 背词 记忆 造句 动词",
+    "steps": [
+      [
+        "把动词放到场景里",
+        "open  ·  read  ·  close",
+        "看着手边的一本书，听三个动作。Open. Read. Close."
+      ],
+      [
+        "打开书",
+        "Open the book.",
+        "想象你在打开这本书。Open the book."
+      ],
+      [
+        "读一页",
+        "Read a page.",
+        "接着，读一页。Read a page."
+      ],
+      [
+        "合上书，再回忆",
+        "Close the book.",
+        "最后，合上书。Close the book. 不看屏幕，你能复述三个动作吗？"
+      ]
+    ]
+  },
+  {
+    "key": "english-grammar",
+    "title": "英语语法 · 现在时的主谓搭配",
+    "category": "英语",
+    "tags": "语法 句子 时态 一般现在时 阅读 主谓",
+    "steps": [
+      [
+        "表达习惯",
+        "I read every day.",
+        "说自己的习惯。I read every day. 每天都读。"
+      ],
+      [
+        "把主语换成她",
+        "She reads every day.",
+        "主语变成她，动词结尾要有变化。She reads every day."
+      ],
+      [
+        "对比朗读",
+        "I play.    He plays.",
+        "对比着读。I play. He plays."
+      ],
+      [
+        "暂停，补全句子",
+        "She  …  every day.",
+        "试着用动词 play 补全句子。答案是。She plays every day."
+      ]
+    ]
+  },
+  {
+    "key": "python-start",
+    "title": "Python 入门 · 第一个变量",
+    "category": "编程",
+    "tags": "python 变量 程序 打印 代码 入门",
+    "steps": [
+      [
+        "保存一个数字",
+        "days = 100",
+        "等号右边的数字，会赋给左边的变量。这里保存的是一百。"
+      ],
+      [
+        "读出变量",
+        "print(days)",
+        "把变量名放到括号里，运行后会看到一百。"
+      ],
+      [
+        "改变它的值",
+        "days = days - 1",
+        "先计算右边的值，得到九十九。再把结果写回同一个变量。"
+      ],
+      [
+        "动手练习",
+        "print(days)",
+        "再打印一次，结果是九十九。试着把最开始的数字换成七，看看会得到什么。"
+      ]
+    ]
+  },
+  {
+    "key": "writing-start",
+    "title": "写作练习 · 用细节改写一句话",
+    "category": "写作",
+    "tags": "写作 创作 文案 描写 表达",
+    "steps": [
+      [
+        "找一个抽象词",
+        "今天很冷。",
+        "这句话告诉读者温度低，试着让读者自己感受到它。"
+      ],
+      [
+        "给出能看见的东西",
+        "窗沿结了一层白霜。",
+        "把抽象的冷，换成一个能看见的细节。窗沿结了一层白霜。"
+      ],
+      [
+        "加一个动作",
+        "我把手缩回袖口。",
+        "再加上一个动作。我把手缩回袖口。"
+      ],
+      [
+        "轮到你了",
+        "车站很热闹。",
+        "试着改写这句话，不用热闹两个字，写出一种声音和一个动作。"
+      ]
+    ]
+  }
+]

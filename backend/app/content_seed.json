@@ -1,0 +1,2272 @@
+[
+  {
+    "kind": "exercise",
+    "key": "marching-in-place",
+    "title": "原地踏步",
+    "rank": 10,
+    "payload": {
+      "english": "March in Place",
+      "group": "热身",
+      "muscle": "全身",
+      "gear": "徒手",
+      "unit": "秒",
+      "steps": [
+        "站稳，放松肩膀，自然摆臂",
+        "左右脚轮流轻抬，平稳落地"
+      ],
+      "caution": "能轻松说话即可，不用追求抬腿高度",
+      "frames": [
+        "/movements/marching-in-place/start.webp",
+        "/movements/marching-in-place/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-warm-up/",
+      "video_title": "NHS · 基础热身相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "arm-circles",
+    "title": "手臂画圈",
+    "rank": 20,
+    "payload": {
+      "english": "Arm Circles",
+      "group": "热身",
+      "muscle": "肩部",
+      "gear": "徒手",
+      "unit": "秒",
+      "steps": [
+        "双手向两侧打开，手肘微屈",
+        "以肩为轴小幅绕圈，中途换方向"
+      ],
+      "caution": "不耸肩，不强压到最大角度",
+      "frames": [
+        "/movements/arm-circles/start.webp",
+        "/movements/arm-circles/mid.webp",
+        "/movements/arm-circles/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-warm-up/",
+      "video_title": "NHS · 基础热身相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "arm-crossovers",
+    "title": "交叉摆臂",
+    "rank": 30,
+    "payload": {
+      "english": "Arm Crossovers",
+      "group": "热身",
+      "muscle": "胸肩",
+      "gear": "徒手",
+      "unit": "秒",
+      "steps": [
+        "双臂向两侧舒展",
+        "轻轻在胸前交叉，左右臂轮流在上"
+      ],
+      "caution": "小幅摆动，避免甩手",
+      "frames": [
+        "/movements/arm-crossovers/start.webp",
+        "/movements/arm-crossovers/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-warm-up/",
+      "video_title": "NHS · 基础热身相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "ankle-circles",
+    "title": "踝关节绕环",
+    "rank": 40,
+    "payload": {
+      "english": "Ankle Circles",
+      "group": "热身",
+      "muscle": "小腿",
+      "gear": "徒手",
+      "unit": "秒",
+      "steps": [
+        "扶稳支撑物或坐下，抬起一只脚",
+        "用脚尖慢慢画圈，两侧交替"
+      ],
+      "caution": "保持身体稳定，不要用力拧踝",
+      "frames": [
+        "/movements/ankle-circles/start.webp",
+        "/movements/ankle-circles/mid.webp",
+        "/movements/ankle-circles/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-warm-up/",
+      "video_title": "NHS · 基础热身相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "step-jack",
+    "title": "侧步开合",
+    "rank": 50,
+    "payload": {
+      "english": "Step Jack",
+      "group": "热身",
+      "muscle": "全身",
+      "gear": "徒手",
+      "unit": "秒",
+      "steps": [
+        "双脚并拢，双臂自然垂放",
+        "向外迈一步同时抬手，回到起点换侧"
+      ],
+      "caution": "全程保留一脚着地",
+      "frames": [
+        "/movements/step-jack/start.webp",
+        "/movements/step-jack/mid.webp",
+        "/movements/step-jack/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-warm-up/",
+      "video_title": "NHS · 基础热身相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "shoulder-blade-squeezes",
+    "title": "站姿肩胛后收",
+    "rank": 60,
+    "payload": {
+      "english": "Shoulder Blade Squeezes",
+      "group": "上肢",
+      "muscle": "上背",
+      "gear": "徒手",
+      "unit": "次",
+      "steps": [
+        "站直并自然下垂双臂",
+        "轻轻将两侧肩胛向后靠拢，再放松"
+      ],
+      "caution": "避免仰头和挺腰借力",
+      "frames": [
+        "/movements/shoulder-blade-squeezes/start.webp",
+        "/movements/shoulder-blade-squeezes/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-arms/",
+      "video_title": "NHS · 手臂训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "wall-slides",
+    "title": "贴墙滑臂",
+    "rank": 70,
+    "payload": {
+      "english": "Wall Slides",
+      "group": "上肢",
+      "muscle": "肩背",
+      "gear": "墙面",
+      "unit": "次",
+      "steps": [
+        "靠墙站立，双肘弯曲呈 W 形",
+        "双手沿墙缓慢上滑，再回到起始位置"
+      ],
+      "caution": "在舒适范围内移动，不勉强贴墙",
+      "frames": [
+        "/movements/wall-slides/start.webp",
+        "/movements/wall-slides/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-arms/",
+      "video_title": "NHS · 手臂训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "wall-push-up",
+    "title": "靠墙俯卧撑",
+    "rank": 80,
+    "payload": {
+      "english": "Wall Push-Up",
+      "group": "上肢",
+      "muscle": "胸肌、肱三头肌",
+      "gear": "墙面",
+      "unit": "次",
+      "steps": [
+        "手撑稳固墙面，手掌略宽于肩，身体成直线",
+        "弯肘靠近墙面，再缓慢推回"
+      ],
+      "caution": "靠近墙面可以减小难度，避免塌腰",
+      "frames": [
+        "/movements/wall-push-up/start.webp",
+        "/movements/wall-push-up/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/",
+      "video_title": "NHS · 站姿俯卧撑等动作示范",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "knee-push-up",
+    "title": "跪姿俯卧撑",
+    "rank": 90,
+    "payload": {
+      "english": "Knee Push-Up",
+      "group": "上肢",
+      "muscle": "胸肌、肱三头肌",
+      "gear": "徒手",
+      "unit": "次",
+      "steps": [
+        "双膝垫软垫，手在肩两侧，肩髋膝成线",
+        "肘部向斜后方弯曲，平稳推回"
+      ],
+      "caution": "膝部不适时停止，可改看靠墙版本",
+      "frames": [
+        "/movements/knee-push-up/start.webp",
+        "/movements/knee-push-up/end.webp"
+      ],
+      "demo": "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/modified-pushup/vid-20084674",
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-arms/",
+      "video_title": "NHS · 手臂训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "push-up",
+    "title": "标准俯卧撑",
+    "rank": 100,
+    "payload": {
+      "english": "Push-Up",
+      "group": "上肢",
+      "muscle": "胸肌、肱三头肌",
+      "gear": "徒手",
+      "unit": "次",
+      "steps": [
+        "双手略宽于肩，头到脚跟成线",
+        "控制下放至舒适位置，再整体推起"
+      ],
+      "caution": "无法保持躯干稳定时改用靠墙版本",
+      "frames": [
+        "/movements/push-up/start.webp",
+        "/movements/push-up/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-arms/",
+      "video_title": "NHS · 手臂训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "bodyweight-squat",
+    "title": "徒手深蹲",
+    "rank": 110,
+    "payload": {
+      "english": "Bodyweight Squat",
+      "group": "下肢",
+      "muscle": "大腿前侧、臀肌",
+      "gear": "徒手",
+      "unit": "次",
+      "steps": [
+        "双脚约与肩同宽，脚尖自然朝外",
+        "臀部向后下方坐，脚掌踩稳后起身"
+      ],
+      "caution": "膝盖沿脚尖方向移动，深度量力而行",
+      "frames": [
+        "/movements/bodyweight-squat/start.webp",
+        "/movements/bodyweight-squat/end.webp"
+      ],
+      "demo": "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/squat/vid-20084663",
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-legs/",
+      "video_title": "NHS · 腿部训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "seated-knee-extension",
+    "title": "坐姿伸膝",
+    "rank": 120,
+    "payload": {
+      "english": "Seated Knee Extension",
+      "group": "下肢",
+      "muscle": "大腿前侧",
+      "gear": "稳固座椅",
+      "unit": "次",
+      "steps": [
+        "坐在无轮稳固椅子上，双脚落地",
+        "轮流伸直一侧小腿，控制还原"
+      ],
+      "caution": "避免猛踢或反弹",
+      "frames": [
+        "/movements/seated-knee-extension/start.webp",
+        "/movements/seated-knee-extension/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-legs/",
+      "video_title": "NHS · 腿部训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "standing-hamstring-curl",
+    "title": "站姿屈膝",
+    "rank": 130,
+    "payload": {
+      "english": "Standing Hamstring Curl",
+      "group": "下肢",
+      "muscle": "大腿后侧",
+      "gear": "徒手",
+      "unit": "次",
+      "steps": [
+        "站稳，可扶墙保持平衡",
+        "交替屈膝，脚跟缓慢接近臀部"
+      ],
+      "caution": "双膝方向保持一致，避免身体前倾",
+      "frames": [
+        "/movements/standing-hamstring-curl/start.webp",
+        "/movements/standing-hamstring-curl/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-legs/",
+      "video_title": "NHS · 腿部训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "standing-hip-abduction",
+    "title": "站姿髋外展",
+    "rank": 140,
+    "payload": {
+      "english": "Standing Hip Abduction",
+      "group": "臀部",
+      "muscle": "臀中肌",
+      "gear": "徒手",
+      "unit": "次",
+      "steps": [
+        "面向前方，扶稳固定支撑物",
+        "将一条腿向侧面小幅抬起，放回再换侧"
+      ],
+      "caution": "脚尖朝前，躯干不要侧倾",
+      "frames": [
+        "/movements/standing-hip-abduction/start.webp",
+        "/movements/standing-hip-abduction/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-bums/",
+      "video_title": "NHS · 臀部训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "side-lying-leg-raise",
+    "title": "侧卧抬腿",
+    "rank": 150,
+    "payload": {
+      "english": "Side-Lying Leg Raise",
+      "group": "臀部",
+      "muscle": "臀中肌",
+      "gear": "徒手",
+      "unit": "次",
+      "steps": [
+        "侧卧，髋部上下对齐，头部有支撑",
+        "上方腿平稳抬起后慢放，两侧均分次数"
+      ],
+      "caution": "骨盆保持稳定，不向后翻",
+      "frames": [
+        "/movements/side-lying-leg-raise/start.webp",
+        "/movements/side-lying-leg-raise/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-bums/",
+      "video_title": "NHS · 臀部训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "glute-bridge",
+    "title": "臀桥",
+    "rank": 160,
+    "payload": {
+      "english": "Glute Bridge",
+      "group": "臀部",
+      "muscle": "臀肌、大腿后侧",
+      "gear": "徒手",
+      "unit": "次",
+      "steps": [
+        "仰卧屈膝，双脚踩稳，手臂放在体侧",
+        "轻抬髋部至肩髋膝成线，再慢慢下放"
+      ],
+      "caution": "避免用腰过度上顶",
+      "frames": [
+        "/movements/glute-bridge/start.webp",
+        "/movements/glute-bridge/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-bums/",
+      "video_title": "NHS · 臀部训练相关视频",
+      "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/core-strength/art-20546851",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "bird-dog",
+    "title": "鸟狗式",
+    "rank": 170,
+    "payload": {
+      "english": "Bird Dog",
+      "group": "核心",
+      "muscle": "腹部、背部",
+      "gear": "徒手",
+      "unit": "次",
+      "steps": [
+        "四点跪姿，双手在肩下，双膝在髋下",
+        "交替伸出对侧手和脚，停稳后收回"
+      ],
+      "caution": "保持骨盆朝下，可先单独伸腿",
+      "frames": [
+        "/movements/bird-dog/start.webp",
+        "/movements/bird-dog/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-abs/",
+      "video_title": "NHS · 腹部训练相关视频",
+      "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/core-strength/art-20546851",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "dead-bug",
+    "title": "死虫式",
+    "rank": 180,
+    "payload": {
+      "english": "Dead Bug",
+      "group": "核心",
+      "muscle": "腹部",
+      "gear": "徒手",
+      "unit": "次",
+      "steps": [
+        "仰卧，双臂上举，屈髋屈膝",
+        "缓慢伸出对侧手脚，再收回换边"
+      ],
+      "caution": "腰背保持稳定，必要时缩小幅度",
+      "frames": [
+        "/movements/dead-bug/start.webp",
+        "/movements/dead-bug/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-abs/",
+      "video_title": "NHS · 腹部训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "knee-plank",
+    "title": "跪姿平板支撑",
+    "rank": 190,
+    "payload": {
+      "english": "Knee Plank",
+      "group": "核心",
+      "muscle": "腹部、肩带",
+      "gear": "徒手",
+      "unit": "秒",
+      "steps": [
+        "前臂和双膝支撑，肘在肩下",
+        "保持肩髋膝成线并自然呼吸"
+      ],
+      "caution": "动作变形时结束，不憋气",
+      "frames": [
+        "/movements/knee-plank/hold.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-abs/",
+      "video_title": "NHS · 腹部训练相关视频",
+      "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/core-strength/art-20546851",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "plank",
+    "title": "平板支撑",
+    "rank": 200,
+    "payload": {
+      "english": "Plank",
+      "group": "核心",
+      "muscle": "腹部、肩带",
+      "gear": "徒手",
+      "unit": "秒",
+      "steps": [
+        "前臂和脚尖支撑，双肘在肩下",
+        "从头到脚跟保持一条直线"
+      ],
+      "caution": "腰部下沉时结束，改用跪姿",
+      "frames": [
+        "/movements/plank/hold.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-abs/",
+      "video_title": "NHS · 腹部训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "cat-cow",
+    "title": "猫牛式",
+    "rank": 210,
+    "payload": {
+      "english": "Cat-Cow",
+      "group": "热身",
+      "muscle": "背部",
+      "gear": "徒手",
+      "unit": "次",
+      "steps": [
+        "四点跪姿，保持肩颈放松",
+        "配合呼吸，轻柔地拱起与放松背部"
+      ],
+      "caution": "不强行压腰或过度仰头",
+      "frames": [
+        "/movements/cat-cow/start.webp",
+        "/movements/cat-cow/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-warm-up/",
+      "video_title": "NHS · 基础热身相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "band-bicep-curl",
+    "title": "弹力带弯举",
+    "rank": 220,
+    "payload": {
+      "english": "Band Bicep Curl",
+      "group": "上肢",
+      "muscle": "肱二头肌",
+      "gear": "长弹力带",
+      "unit": "次",
+      "steps": [
+        "双脚踩稳弹力带中段，握紧两端",
+        "上臂贴近身体，弯肘拉起后慢慢还原"
+      ],
+      "caution": "确认带子无裂口，不要突然松手",
+      "frames": [
+        "/movements/band-bicep-curl/start.webp",
+        "/movements/band-bicep-curl/end.webp"
+      ],
+      "demo": "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/biceps-curl/vid-20084666",
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-arms/",
+      "video_title": "NHS · 手臂训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "band-row",
+    "title": "弹力带坐姿划船",
+    "rank": 230,
+    "payload": {
+      "english": "Resistance Band Row",
+      "group": "上肢",
+      "muscle": "背阔肌、上背",
+      "gear": "长弹力带",
+      "unit": "次",
+      "steps": [
+        "坐稳，弹力带绕过双脚脚掌中部",
+        "双肘向后拉近肋部，控制还原"
+      ],
+      "caution": "先确认带子不滑脱，保持背部稳定",
+      "frames": [
+        "/movements/band-row/start.webp",
+        "/movements/band-row/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-arms/",
+      "video_title": "NHS · 手臂训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "band-pull-apart",
+    "title": "弹力带水平拉开",
+    "rank": 240,
+    "payload": {
+      "english": "Band Pull-Apart",
+      "group": "上肢",
+      "muscle": "上背、肩后侧",
+      "gear": "长弹力带",
+      "unit": "次",
+      "steps": [
+        "胸前平举双手，握住松紧合适的弹力带",
+        "缓慢向两侧打开，再控制收回"
+      ],
+      "caution": "保持肩膀下沉，带子不要朝向脸部",
+      "frames": [
+        "/movements/band-pull-apart/start.webp",
+        "/movements/band-pull-apart/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-arms/",
+      "video_title": "NHS · 手臂训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "band-lateral-walk",
+    "title": "环形带侧步",
+    "rank": 250,
+    "payload": {
+      "english": "Band Lateral Walk",
+      "group": "臀部",
+      "muscle": "臀中肌",
+      "gear": "环形弹力带",
+      "unit": "次",
+      "steps": [
+        "环形带套在膝盖上方，髋膝微屈",
+        "向一侧小步移动后并回，两侧均分次数"
+      ],
+      "caution": "保持膝盖朝向脚尖",
+      "frames": [
+        "/movements/band-lateral-walk/start.webp",
+        "/movements/band-lateral-walk/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-bums/",
+      "video_title": "NHS · 臀部训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "banded-glute-bridge",
+    "title": "环形带臀桥",
+    "rank": 260,
+    "payload": {
+      "english": "Banded Glute Bridge",
+      "group": "臀部",
+      "muscle": "臀肌",
+      "gear": "环形弹力带",
+      "unit": "次",
+      "steps": [
+        "仰卧屈膝，环形带放在膝盖上方",
+        "双脚踩稳抬髋，控制下降"
+      ],
+      "caution": "膝盖与脚尖方向一致，避免膝内扣",
+      "frames": [
+        "/movements/banded-glute-bridge/start.webp",
+        "/movements/banded-glute-bridge/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-bums/",
+      "video_title": "NHS · 臀部训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "biceps-curl",
+    "title": "哑铃弯举",
+    "rank": 270,
+    "payload": {
+      "english": "Biceps Curl",
+      "group": "上肢",
+      "muscle": "肱二头肌",
+      "gear": "哑铃",
+      "unit": "次",
+      "steps": [
+        "站稳，双手持铃垂于身侧",
+        "上臂固定，屈肘举起后慢放"
+      ],
+      "caution": "选易控制的重量，不甩动身体",
+      "frames": [
+        "/movements/biceps-curl/start.webp",
+        "/movements/biceps-curl/end.webp"
+      ],
+      "demo": "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/biceps-curl/vid-20084675",
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-arms/",
+      "video_title": "NHS · 手臂训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "dumbbell-floor-press",
+    "title": "哑铃地板卧推",
+    "rank": 280,
+    "payload": {
+      "english": "Dumbbell Floor Press",
+      "group": "上肢",
+      "muscle": "胸肌、肱三头肌",
+      "gear": "哑铃",
+      "unit": "次",
+      "steps": [
+        "仰卧屈膝，前臂竖直，上臂贴近地面",
+        "将哑铃平稳向上推，再慢放至上臂轻触地面"
+      ],
+      "caution": "手腕平直，不用大重量",
+      "frames": [
+        "/movements/dumbbell-floor-press/start.webp",
+        "/movements/dumbbell-floor-press/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-arms/",
+      "video_title": "NHS · 手臂训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "dumbbell-row",
+    "title": "单臂哑铃划船",
+    "rank": 290,
+    "payload": {
+      "english": "Dumbbell Row",
+      "group": "上肢",
+      "muscle": "背阔肌",
+      "gear": "哑铃与训练凳",
+      "unit": "次",
+      "steps": [
+        "一手一膝支撑稳固训练凳，躯干稳定",
+        "另一侧肘部沿身侧后拉，慢放后换侧"
+      ],
+      "caution": "总次数两侧均分，避免转腰",
+      "frames": [
+        "/movements/dumbbell-row/start.webp",
+        "/movements/dumbbell-row/end.webp"
+      ],
+      "demo": "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/bent-over-row/vid-20084680",
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-arms/",
+      "video_title": "NHS · 手臂训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "dumbbell-shoulder-press",
+    "title": "坐姿哑铃推举",
+    "rank": 300,
+    "payload": {
+      "english": "Dumbbell Shoulder Press",
+      "group": "上肢",
+      "muscle": "肩部",
+      "gear": "哑铃与训练凳",
+      "unit": "次",
+      "steps": [
+        "坐稳，双手将哑铃放于肩部两侧",
+        "缓慢上推到舒适范围，控制回落"
+      ],
+      "caution": "保持躯干稳定，避免腰部反弓",
+      "frames": [
+        "/movements/dumbbell-shoulder-press/start.webp",
+        "/movements/dumbbell-shoulder-press/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-arms/",
+      "video_title": "NHS · 手臂训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "goblet-squat",
+    "title": "哑铃杯式深蹲",
+    "rank": 310,
+    "payload": {
+      "english": "Goblet Squat",
+      "group": "下肢",
+      "muscle": "大腿前侧、臀肌",
+      "gear": "哑铃",
+      "unit": "次",
+      "steps": [
+        "双手稳握轻哑铃贴近胸前",
+        "髋膝同时弯曲，踩稳后起身"
+      ],
+      "caution": "先熟悉徒手版本，全脚掌着地",
+      "frames": [
+        "/movements/goblet-squat/start.webp",
+        "/movements/goblet-squat/end.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-legs/",
+      "video_title": "NHS · 腿部训练相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "wall-calf-stretch",
+    "title": "扶墙小腿拉伸",
+    "rank": 320,
+    "payload": {
+      "english": "Wall Calf Stretch",
+      "group": "拉伸",
+      "muscle": "小腿",
+      "gear": "墙面",
+      "unit": "秒",
+      "steps": [
+        "双手扶墙，一脚在前一脚在后",
+        "后脚跟踩地，身体轻轻前移，换侧重复"
+      ],
+      "caution": "两侧均分时间，有轻微牵拉感即可",
+      "frames": [
+        "/movements/wall-calf-stretch/hold.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-cool-down/",
+      "video_title": "NHS · 运动后放松相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "seated-hamstring-stretch",
+    "title": "坐姿腿后侧拉伸",
+    "rank": 330,
+    "payload": {
+      "english": "Seated Hamstring Stretch",
+      "group": "拉伸",
+      "muscle": "大腿后侧",
+      "gear": "徒手",
+      "unit": "秒",
+      "steps": [
+        "坐稳，腿向前伸，膝可微屈",
+        "从髋部缓慢向前倾，保持自然呼吸"
+      ],
+      "caution": "无需触碰脚尖，不弹震",
+      "frames": [
+        "/movements/seated-hamstring-stretch/hold.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-cool-down/",
+      "video_title": "NHS · 运动后放松相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "butterfly-stretch",
+    "title": "蝴蝶式拉伸",
+    "rank": 340,
+    "payload": {
+      "english": "Butterfly Stretch",
+      "group": "拉伸",
+      "muscle": "大腿内侧",
+      "gear": "徒手",
+      "unit": "秒",
+      "steps": [
+        "坐稳后双脚脚掌相对",
+        "背部自然伸展，让双膝向两侧放松"
+      ],
+      "caution": "不用手用力压膝",
+      "frames": [
+        "/movements/butterfly-stretch/hold.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-cool-down/",
+      "video_title": "NHS · 运动后放松相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "standing-quad-stretch",
+    "title": "站姿大腿前侧拉伸",
+    "rank": 350,
+    "payload": {
+      "english": "Standing Quad Stretch",
+      "group": "拉伸",
+      "muscle": "大腿前侧",
+      "gear": "徒手",
+      "unit": "秒",
+      "steps": [
+        "一手扶稳固定物体，另一手握同侧脚踝",
+        "双膝靠近，脚跟轻靠臀部后换侧"
+      ],
+      "caution": "保持身体直立，不向后扭膝",
+      "frames": [
+        "/movements/standing-quad-stretch/hold.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-cool-down/",
+      "video_title": "NHS · 运动后放松相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+      "standing": false
+    }
+  },
+  {
+    "kind": "exercise",
+    "key": "overhead-triceps-stretch",
+    "title": "头后手臂拉伸",
+    "rank": 360,
+    "payload": {
+      "english": "Overhead Triceps Stretch",
+      "group": "拉伸",
+      "muscle": "肱三头肌",
+      "gear": "徒手",
+      "unit": "秒",
+      "steps": [
+        "一手抬起屈肘，手掌向肩背靠近",
+        "另一手轻扶手肘，放松呼吸后换侧"
+      ],
+      "caution": "不压迫头颈，不追求极限幅度",
+      "frames": [
+        "/movements/overhead-triceps-stretch/hold.webp"
+      ],
+      "demo": null,
+      "video": "https://www.nhs.uk/live-well/exercise/strength-and-resistance/body-blast-cool-down/",
+      "video_title": "NHS · 运动后放松相关视频",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+      "standing": true
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-1",
+    "title": "全身均衡 · 徒手 · 综合 A",
+    "rank": 500,
+    "payload": {
+      "focus": "全身均衡",
+      "gear": "徒手",
+      "standing_only": false,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "bodyweight-squat",
+        "wall-push-up",
+        "bird-dog",
+        "shoulder-blade-squeezes"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-2",
+    "title": "全身均衡 · 徒手 · 综合 B",
+    "rank": 500,
+    "payload": {
+      "focus": "全身均衡",
+      "gear": "徒手",
+      "standing_only": false,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "shoulder-blade-squeezes",
+        "glute-bridge",
+        "wall-push-up",
+        "dead-bug"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-3",
+    "title": "全身均衡 · 徒手 · 站姿 A",
+    "rank": 500,
+    "payload": {
+      "focus": "全身均衡",
+      "gear": "徒手",
+      "standing_only": true,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "bodyweight-squat",
+        "wall-push-up",
+        "standing-hamstring-curl",
+        "shoulder-blade-squeezes"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-4",
+    "title": "全身均衡 · 徒手 · 站姿 B",
+    "rank": 500,
+    "payload": {
+      "focus": "全身均衡",
+      "gear": "徒手",
+      "standing_only": true,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "shoulder-blade-squeezes",
+        "standing-hip-abduction",
+        "wall-push-up",
+        "standing-hamstring-curl"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-5",
+    "title": "全身均衡 · 哑铃 · 综合 A",
+    "rank": 500,
+    "payload": {
+      "focus": "全身均衡",
+      "gear": "哑铃",
+      "standing_only": false,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "bodyweight-squat",
+        "wall-push-up",
+        "bird-dog",
+        "biceps-curl"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-6",
+    "title": "全身均衡 · 哑铃 · 综合 B",
+    "rank": 500,
+    "payload": {
+      "focus": "全身均衡",
+      "gear": "哑铃",
+      "standing_only": false,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "biceps-curl",
+        "glute-bridge",
+        "dumbbell-floor-press",
+        "dead-bug"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-7",
+    "title": "全身均衡 · 哑铃 · 站姿 A",
+    "rank": 500,
+    "payload": {
+      "focus": "全身均衡",
+      "gear": "哑铃",
+      "standing_only": true,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "bodyweight-squat",
+        "wall-push-up",
+        "standing-hamstring-curl",
+        "biceps-curl"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-8",
+    "title": "全身均衡 · 哑铃 · 站姿 B",
+    "rank": 500,
+    "payload": {
+      "focus": "全身均衡",
+      "gear": "哑铃",
+      "standing_only": true,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "biceps-curl",
+        "standing-hip-abduction",
+        "wall-push-up",
+        "standing-hamstring-curl"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-9",
+    "title": "全身均衡 · 长弹力带 · 综合 A",
+    "rank": 500,
+    "payload": {
+      "focus": "全身均衡",
+      "gear": "长弹力带",
+      "standing_only": false,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "bodyweight-squat",
+        "wall-push-up",
+        "bird-dog",
+        "band-pull-apart"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-10",
+    "title": "全身均衡 · 长弹力带 · 综合 B",
+    "rank": 500,
+    "payload": {
+      "focus": "全身均衡",
+      "gear": "长弹力带",
+      "standing_only": false,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "band-pull-apart",
+        "glute-bridge",
+        "wall-push-up",
+        "dead-bug"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-11",
+    "title": "全身均衡 · 长弹力带 · 站姿 A",
+    "rank": 500,
+    "payload": {
+      "focus": "全身均衡",
+      "gear": "长弹力带",
+      "standing_only": true,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "bodyweight-squat",
+        "wall-push-up",
+        "standing-hamstring-curl",
+        "band-pull-apart"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-12",
+    "title": "全身均衡 · 长弹力带 · 站姿 B",
+    "rank": 500,
+    "payload": {
+      "focus": "全身均衡",
+      "gear": "长弹力带",
+      "standing_only": true,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "band-pull-apart",
+        "standing-hip-abduction",
+        "wall-push-up",
+        "standing-hamstring-curl"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-13",
+    "title": "上肢 · 徒手 · 综合 A",
+    "rank": 500,
+    "payload": {
+      "focus": "上肢",
+      "gear": "徒手",
+      "standing_only": false,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "wall-push-up",
+        "shoulder-blade-squeezes",
+        "wall-slides",
+        "glute-bridge"
+      ],
+      "cooldown": "overhead-triceps-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-14",
+    "title": "上肢 · 徒手 · 综合 B",
+    "rank": 500,
+    "payload": {
+      "focus": "上肢",
+      "gear": "徒手",
+      "standing_only": false,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "shoulder-blade-squeezes",
+        "wall-push-up",
+        "wall-slides",
+        "bodyweight-squat"
+      ],
+      "cooldown": "overhead-triceps-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-15",
+    "title": "上肢 · 徒手 · 站姿 A",
+    "rank": 500,
+    "payload": {
+      "focus": "上肢",
+      "gear": "徒手",
+      "standing_only": true,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "wall-push-up",
+        "shoulder-blade-squeezes",
+        "wall-slides",
+        "standing-hip-abduction"
+      ],
+      "cooldown": "overhead-triceps-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-16",
+    "title": "上肢 · 徒手 · 站姿 B",
+    "rank": 500,
+    "payload": {
+      "focus": "上肢",
+      "gear": "徒手",
+      "standing_only": true,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "shoulder-blade-squeezes",
+        "wall-push-up",
+        "wall-slides",
+        "bodyweight-squat"
+      ],
+      "cooldown": "overhead-triceps-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-17",
+    "title": "上肢 · 哑铃 · 综合 A",
+    "rank": 500,
+    "payload": {
+      "focus": "上肢",
+      "gear": "哑铃",
+      "standing_only": false,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "wall-push-up",
+        "biceps-curl",
+        "wall-slides",
+        "glute-bridge"
+      ],
+      "cooldown": "overhead-triceps-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-18",
+    "title": "上肢 · 哑铃 · 综合 B",
+    "rank": 500,
+    "payload": {
+      "focus": "上肢",
+      "gear": "哑铃",
+      "standing_only": false,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "biceps-curl",
+        "dumbbell-floor-press",
+        "wall-slides",
+        "bodyweight-squat"
+      ],
+      "cooldown": "overhead-triceps-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-19",
+    "title": "上肢 · 哑铃 · 站姿 A",
+    "rank": 500,
+    "payload": {
+      "focus": "上肢",
+      "gear": "哑铃",
+      "standing_only": true,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "wall-push-up",
+        "biceps-curl",
+        "wall-slides",
+        "standing-hip-abduction"
+      ],
+      "cooldown": "overhead-triceps-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-20",
+    "title": "上肢 · 哑铃 · 站姿 B",
+    "rank": 500,
+    "payload": {
+      "focus": "上肢",
+      "gear": "哑铃",
+      "standing_only": true,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "biceps-curl",
+        "wall-push-up",
+        "wall-slides",
+        "bodyweight-squat"
+      ],
+      "cooldown": "overhead-triceps-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-21",
+    "title": "上肢 · 长弹力带 · 综合 A",
+    "rank": 500,
+    "payload": {
+      "focus": "上肢",
+      "gear": "长弹力带",
+      "standing_only": false,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "wall-push-up",
+        "band-pull-apart",
+        "wall-slides",
+        "glute-bridge"
+      ],
+      "cooldown": "overhead-triceps-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-22",
+    "title": "上肢 · 长弹力带 · 综合 B",
+    "rank": 500,
+    "payload": {
+      "focus": "上肢",
+      "gear": "长弹力带",
+      "standing_only": false,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "band-pull-apart",
+        "wall-push-up",
+        "wall-slides",
+        "bodyweight-squat"
+      ],
+      "cooldown": "overhead-triceps-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-23",
+    "title": "上肢 · 长弹力带 · 站姿 A",
+    "rank": 500,
+    "payload": {
+      "focus": "上肢",
+      "gear": "长弹力带",
+      "standing_only": true,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "wall-push-up",
+        "band-pull-apart",
+        "wall-slides",
+        "standing-hip-abduction"
+      ],
+      "cooldown": "overhead-triceps-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-24",
+    "title": "上肢 · 长弹力带 · 站姿 B",
+    "rank": 500,
+    "payload": {
+      "focus": "上肢",
+      "gear": "长弹力带",
+      "standing_only": true,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "band-pull-apart",
+        "wall-push-up",
+        "wall-slides",
+        "bodyweight-squat"
+      ],
+      "cooldown": "overhead-triceps-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-25",
+    "title": "下肢 · 徒手 · 综合 A",
+    "rank": 500,
+    "payload": {
+      "focus": "下肢",
+      "gear": "徒手",
+      "standing_only": false,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "bodyweight-squat",
+        "glute-bridge",
+        "standing-hip-abduction",
+        "shoulder-blade-squeezes"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-26",
+    "title": "下肢 · 徒手 · 综合 B",
+    "rank": 500,
+    "payload": {
+      "focus": "下肢",
+      "gear": "徒手",
+      "standing_only": false,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "glute-bridge",
+        "bodyweight-squat",
+        "standing-hamstring-curl",
+        "wall-push-up"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-27",
+    "title": "下肢 · 徒手 · 站姿 A",
+    "rank": 500,
+    "payload": {
+      "focus": "下肢",
+      "gear": "徒手",
+      "standing_only": true,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "bodyweight-squat",
+        "standing-hip-abduction",
+        "shoulder-blade-squeezes"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-28",
+    "title": "下肢 · 徒手 · 站姿 B",
+    "rank": 500,
+    "payload": {
+      "focus": "下肢",
+      "gear": "徒手",
+      "standing_only": true,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "standing-hip-abduction",
+        "bodyweight-squat",
+        "standing-hamstring-curl",
+        "wall-push-up"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-29",
+    "title": "下肢 · 哑铃 · 综合 A",
+    "rank": 500,
+    "payload": {
+      "focus": "下肢",
+      "gear": "哑铃",
+      "standing_only": false,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "bodyweight-squat",
+        "glute-bridge",
+        "standing-hip-abduction",
+        "biceps-curl"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-30",
+    "title": "下肢 · 哑铃 · 综合 B",
+    "rank": 500,
+    "payload": {
+      "focus": "下肢",
+      "gear": "哑铃",
+      "standing_only": false,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "glute-bridge",
+        "bodyweight-squat",
+        "standing-hamstring-curl",
+        "dumbbell-floor-press"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-31",
+    "title": "下肢 · 哑铃 · 站姿 A",
+    "rank": 500,
+    "payload": {
+      "focus": "下肢",
+      "gear": "哑铃",
+      "standing_only": true,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "bodyweight-squat",
+        "standing-hip-abduction",
+        "biceps-curl"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-32",
+    "title": "下肢 · 哑铃 · 站姿 B",
+    "rank": 500,
+    "payload": {
+      "focus": "下肢",
+      "gear": "哑铃",
+      "standing_only": true,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "standing-hip-abduction",
+        "bodyweight-squat",
+        "standing-hamstring-curl",
+        "wall-push-up"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-33",
+    "title": "下肢 · 长弹力带 · 综合 A",
+    "rank": 500,
+    "payload": {
+      "focus": "下肢",
+      "gear": "长弹力带",
+      "standing_only": false,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "bodyweight-squat",
+        "glute-bridge",
+        "standing-hip-abduction",
+        "band-pull-apart"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-34",
+    "title": "下肢 · 长弹力带 · 综合 B",
+    "rank": 500,
+    "payload": {
+      "focus": "下肢",
+      "gear": "长弹力带",
+      "standing_only": false,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "glute-bridge",
+        "bodyweight-squat",
+        "standing-hamstring-curl",
+        "wall-push-up"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-35",
+    "title": "下肢 · 长弹力带 · 站姿 A",
+    "rank": 500,
+    "payload": {
+      "focus": "下肢",
+      "gear": "长弹力带",
+      "standing_only": true,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "bodyweight-squat",
+        "standing-hip-abduction",
+        "band-pull-apart"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-36",
+    "title": "下肢 · 长弹力带 · 站姿 B",
+    "rank": 500,
+    "payload": {
+      "focus": "下肢",
+      "gear": "长弹力带",
+      "standing_only": true,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "standing-hip-abduction",
+        "bodyweight-squat",
+        "standing-hamstring-curl",
+        "wall-push-up"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-37",
+    "title": "核心 · 徒手 · 综合 A",
+    "rank": 500,
+    "payload": {
+      "focus": "核心",
+      "gear": "徒手",
+      "standing_only": false,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "bird-dog",
+        "knee-plank",
+        "glute-bridge",
+        "wall-push-up"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-38",
+    "title": "核心 · 徒手 · 综合 B",
+    "rank": 500,
+    "payload": {
+      "focus": "核心",
+      "gear": "徒手",
+      "standing_only": false,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "dead-bug",
+        "knee-plank",
+        "glute-bridge",
+        "wall-push-up"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-39",
+    "title": "核心 · 徒手 · 站姿 A",
+    "rank": 500,
+    "payload": {
+      "focus": "核心",
+      "gear": "徒手",
+      "standing_only": true,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "standing-hamstring-curl",
+        "standing-hip-abduction",
+        "shoulder-blade-squeezes",
+        "bodyweight-squat"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-40",
+    "title": "核心 · 徒手 · 站姿 B",
+    "rank": 500,
+    "payload": {
+      "focus": "核心",
+      "gear": "徒手",
+      "standing_only": true,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "standing-hamstring-curl",
+        "standing-hip-abduction",
+        "shoulder-blade-squeezes",
+        "bodyweight-squat"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-41",
+    "title": "核心 · 哑铃 · 综合 A",
+    "rank": 500,
+    "payload": {
+      "focus": "核心",
+      "gear": "哑铃",
+      "standing_only": false,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "bird-dog",
+        "knee-plank",
+        "glute-bridge",
+        "wall-push-up"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-42",
+    "title": "核心 · 哑铃 · 综合 B",
+    "rank": 500,
+    "payload": {
+      "focus": "核心",
+      "gear": "哑铃",
+      "standing_only": false,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "dead-bug",
+        "knee-plank",
+        "glute-bridge",
+        "dumbbell-floor-press"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-43",
+    "title": "核心 · 哑铃 · 站姿 A",
+    "rank": 500,
+    "payload": {
+      "focus": "核心",
+      "gear": "哑铃",
+      "standing_only": true,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "standing-hamstring-curl",
+        "standing-hip-abduction",
+        "biceps-curl",
+        "bodyweight-squat"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-44",
+    "title": "核心 · 哑铃 · 站姿 B",
+    "rank": 500,
+    "payload": {
+      "focus": "核心",
+      "gear": "哑铃",
+      "standing_only": true,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "standing-hamstring-curl",
+        "standing-hip-abduction",
+        "biceps-curl",
+        "bodyweight-squat"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-45",
+    "title": "核心 · 长弹力带 · 综合 A",
+    "rank": 500,
+    "payload": {
+      "focus": "核心",
+      "gear": "长弹力带",
+      "standing_only": false,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "bird-dog",
+        "knee-plank",
+        "glute-bridge",
+        "wall-push-up"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-46",
+    "title": "核心 · 长弹力带 · 综合 B",
+    "rank": 500,
+    "payload": {
+      "focus": "核心",
+      "gear": "长弹力带",
+      "standing_only": false,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "dead-bug",
+        "knee-plank",
+        "glute-bridge",
+        "wall-push-up"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-47",
+    "title": "核心 · 长弹力带 · 站姿 A",
+    "rank": 500,
+    "payload": {
+      "focus": "核心",
+      "gear": "长弹力带",
+      "standing_only": true,
+      "variant": "A",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "standing-hamstring-curl",
+        "standing-hip-abduction",
+        "band-pull-apart",
+        "bodyweight-squat"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "routine",
+    "key": "routine-48",
+    "title": "核心 · 长弹力带 · 站姿 B",
+    "rank": 500,
+    "payload": {
+      "focus": "核心",
+      "gear": "长弹力带",
+      "standing_only": true,
+      "variant": "B",
+      "warmups": [
+        "marching-in-place",
+        "arm-circles"
+      ],
+      "moves": [
+        "standing-hamstring-curl",
+        "standing-hip-abduction",
+        "band-pull-apart",
+        "bodyweight-squat"
+      ],
+      "cooldown": "wall-calf-stretch"
+    }
+  },
+  {
+    "kind": "direction",
+    "key": "direction-code",
+    "title": "编程开发",
+    "rank": 10,
+    "payload": {
+      "summary": "转型 AI 应用开发、完成开源项目",
+      "icon": "code",
+      "example": "",
+      "outcome": "",
+      "minutes": null
+    }
+  },
+  {
+    "kind": "direction",
+    "key": "direction-write",
+    "title": "内容创作",
+    "rank": 20,
+    "payload": {
+      "summary": "发布系列作品、培养更新习惯",
+      "icon": "write",
+      "example": "",
+      "outcome": "",
+      "minutes": null
+    }
+  },
+  {
+    "kind": "direction",
+    "key": "direction-book",
+    "title": "学习成长",
+    "rank": 30,
+    "payload": {
+      "summary": "备考、阅读、英语学习",
+      "icon": "book",
+      "example": "",
+      "outcome": "",
+      "minutes": null
+    }
+  },
+  {
+    "kind": "direction",
+    "key": "direction-fitness",
+    "title": "健身训练",
+    "rank": 40,
+    "payload": {
+      "summary": "居家力量、逐组记录、动作教程",
+      "icon": "fitness",
+      "example": "百日居家力量训练",
+      "outcome": "建立稳定的运动习惯，独立完成一套力量练习",
+      "minutes": null
+    }
+  },
+  {
+    "kind": "prompt",
+    "key": "prompt-fitness-0",
+    "title": "我今天训练到哪里了？",
+    "rank": 10,
+    "payload": {
+      "scope": "fitness"
+    }
+  },
+  {
+    "kind": "prompt",
+    "key": "prompt-fitness-1",
+    "title": "今日先练哪个？",
+    "rank": 20,
+    "payload": {
+      "scope": "fitness"
+    }
+  },
+  {
+    "kind": "prompt",
+    "key": "prompt-fitness-2",
+    "title": "深蹲怎么做？",
+    "rank": 30,
+    "payload": {
+      "scope": "fitness"
+    }
+  },
+  {
+    "kind": "prompt",
+    "key": "prompt-fitness-3",
+    "title": "最近一周训练怎么样？",
+    "rank": 40,
+    "payload": {
+      "scope": "fitness"
+    }
+  },
+  {
+    "kind": "prompt",
+    "key": "prompt-fitness-4",
+    "title": "上次训练做了什么？",
+    "rank": 50,
+    "payload": {
+      "scope": "fitness"
+    }
+  },
+  {
+    "kind": "prompt",
+    "key": "prompt-fitness-5",
+    "title": "明天练什么？",
+    "rank": 60,
+    "payload": {
+      "scope": "fitness"
+    }
+  },
+  {
+    "kind": "prompt",
+    "key": "prompt-general-0",
+    "title": "我今天应该做什么？",
+    "rank": 10,
+    "payload": {
+      "scope": "general"
+    }
+  },
+  {
+    "kind": "prompt",
+    "key": "prompt-general-1",
+    "title": "这周完成率为什么下降了？",
+    "rank": 20,
+    "payload": {
+      "scope": "general"
+    }
+  },
+  {
+    "kind": "prompt",
+    "key": "prompt-general-2",
+    "title": "明天只有一小时怎么办？",
+    "rank": 30,
+    "payload": {
+      "scope": "general"
+    }
+  },
+  {
+    "kind": "prompt",
+    "key": "prompt-general-3",
+    "title": "当前阶段的目标是什么？",
+    "rank": 40,
+    "payload": {
+      "scope": "general"
+    }
+  },
+  {
+    "kind": "prompt",
+    "key": "prompt-all-0",
+    "title": "帮我调整未来一周的计划",
+    "rank": 100,
+    "payload": {
+      "scope": "all"
+    }
+  },
+  {
+    "kind": "article",
+    "key": "article-0",
+    "title": "第一次训练怎么记录？",
+    "rank": 10,
+    "payload": {
+      "category": "训练入门",
+      "body": "从「今天」进入当前训练，按页面顺序记录每一组。填写真实次数或秒数，选择体感。最后一组可以补充总用时。\n\n如果填错，在当天打卡前可撤销上一组。提前结束也会保留已经记录的内容。",
+      "link": "",
+      "cover": ""
+    }
+  },
+  {
+    "kind": "article",
+    "key": "article-1",
+    "title": "如何查看分解图和视频？",
+    "rank": 20,
+    "payload": {
+      "category": "动作教程",
+      "body": "打开「训练」中的动作库，按部位或器械筛选。点开动作即可查看步骤、注意事项以及相关教程。\n\n训练时也能从进度表点开动作名。",
+      "link": "",
+      "cover": ""
+    }
+  },
+  {
+    "kind": "article",
+    "key": "article-2",
+    "title": "怎样让计划跟上自己的节奏？",
+    "rank": 30,
+    "payload": {
+      "category": "常见问题",
+      "body": "在「计划」里打开复盘中心，生成每周复盘。你也可以向助手说明剩余时间和遇到的困难。\n\n在确认调整前可以查看新旧安排。确认只会调整未来还没开始的行动。",
+      "link": "",
+      "cover": ""
+    }
+  },
+  {
+    "kind": "banner",
+    "key": "banner-welcome",
+    "title": "新手指南",
+    "rank": 100,
+    "payload": {
+      "body": "了解如何记录训练、查看教程和调整计划。",
+      "target": "/training?tab=learn",
+      "scope": "all",
+      "cover": "",
+      "start": null,
+      "end": null
+    }
+  }
+]

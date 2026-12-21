@@ -1,0 +1,7 @@
+.venv
+.*cache
+.env*
+*.sqlite*
+*.log
+**/__pycache__
+tests

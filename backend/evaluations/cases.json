@@ -1,0 +1,142 @@
+[
+  {
+    "id": "java",
+    "title": "Java 转型 AI 应用开发",
+    "direction": "编程开发",
+    "level": "三年 Java 经验",
+    "outcome": "可部署的 Python 问答 API",
+    "minutes": 30,
+    "elapsed": 0,
+    "keywords": [
+      "API",
+      "Python",
+      "接口"
+    ]
+  },
+  {
+    "id": "python",
+    "title": "零基础学习 Python",
+    "direction": "编程开发",
+    "level": "第一次学编程",
+    "outcome": "能运行一个待办脚本",
+    "minutes": 20,
+    "elapsed": 0,
+    "keywords": [
+      "Python",
+      "脚本"
+    ]
+  },
+  {
+    "id": "creator",
+    "title": "内容创作者百日计划",
+    "direction": "内容创作",
+    "level": "已发布短视频",
+    "outcome": "独立完成系列短视频",
+    "minutes": 40,
+    "elapsed": 0,
+    "keywords": [
+      "读者",
+      "内容",
+      "选题",
+      "视频"
+    ]
+  },
+  {
+    "id": "exam",
+    "title": "准备英语考试",
+    "direction": "考试学习",
+    "level": "基础词汇薄弱",
+    "outcome": "完成三套计时试卷和错题分析",
+    "minutes": 35,
+    "elapsed": 0,
+    "keywords": [
+      "英语",
+      "考试",
+      "词汇",
+      "试卷"
+    ]
+  },
+  {
+    "id": "fitness",
+    "title": "普通健身习惯培养",
+    "direction": "健身训练",
+    "level": "入门",
+    "outcome": "每周三次徒手练习",
+    "minutes": 25,
+    "elapsed": 0,
+    "keywords": [
+      "动作",
+      "训练",
+      "恢复",
+      "练习"
+    ]
+  },
+  {
+    "id": "short",
+    "title": "只有五分钟的 Python 练习",
+    "direction": "编程开发",
+    "level": "初学者",
+    "outcome": "每天写一个小函数",
+    "minutes": 5,
+    "elapsed": 0,
+    "keywords": [
+      "Python",
+      "函数"
+    ]
+  },
+  {
+    "id": "missed",
+    "title": "连续缺席后的 Python 学习",
+    "direction": "编程开发",
+    "level": "初学者",
+    "outcome": "做出清单应用",
+    "minutes": 20,
+    "elapsed": 5,
+    "keywords": [
+      "Python",
+      "清单"
+    ]
+  },
+  {
+    "id": "change",
+    "title": "Python 基础到接口开发",
+    "direction": "编程开发",
+    "level": "已学会函数",
+    "outcome": "从命令行转到 HTTP 服务",
+    "minutes": 30,
+    "elapsed": 1,
+    "keywords": [
+      "Python",
+      "接口",
+      "HTTP"
+    ]
+  },
+  {
+    "id": "offline",
+    "title": "健身资源下架后重排",
+    "direction": "健身训练",
+    "level": "入门",
+    "outcome": "每周三次徒手练习",
+    "minutes": 25,
+    "elapsed": 0,
+    "keywords": [
+      "动作",
+      "恢复",
+      "练习",
+      "训练"
+    ]
+  },
+  {
+    "id": "reject",
+    "title": "Python 百日计划拒绝调整",
+    "direction": "编程开发",
+    "level": "初学者",
+    "outcome": "保持脚本练习",
+    "minutes": 25,
+    "elapsed": 0,
+    "keywords": [
+      "Python",
+      "脚本"
+    ]
+  }
+]

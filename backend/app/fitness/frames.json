@@ -1,0 +1,372 @@
+{
+  "ankle-circles": {
+    "name": "Ankle Circles",
+    "muscles": [
+      "calves"
+    ],
+    "frames": {
+      "start": "78ad4d7b2466a3340b9fed5d6a4cbb39cab031ea",
+      "mid": "98698da193a5de84e8ab8df3ad3d100e6132ea43",
+      "end": "bc5e4c293c7430882f37d222db77296b33449b47"
+    }
+  },
+  "arm-circles": {
+    "name": "Arm Circles",
+    "muscles": [
+      "shoulders"
+    ],
+    "frames": {
+      "start": "1eb8ecb8193792dfa9a273276058639611ba284d",
+      "mid": "1c9283cf4b63cb5dba3dc431c61f75cfdabbdd33",
+      "end": "e4351a23f9264b1cd1e55d147b9a57ac69e2bf54"
+    }
+  },
+  "arm-crossovers": {
+    "name": "Arm Crossovers",
+    "muscles": [
+      "shoulders"
+    ],
+    "frames": {
+      "start": "3fecb7808049eee4f5b9ce99a26e0841ff90fe8c",
+      "end": "3edf40a41564044506640411304b6624feee391e"
+    }
+  },
+  "band-bicep-curl": {
+    "name": "Band Bicep Curl",
+    "muscles": [
+      "biceps"
+    ],
+    "frames": {
+      "start": "fed9a3154d13b9f5ed9660298e29006c120891b3",
+      "end": "69bde2e66154ef8b0b86a099d707b125de033f42"
+    }
+  },
+  "band-lateral-walk": {
+    "name": "Band Lateral Walk",
+    "muscles": [
+      "glutes"
+    ],
+    "frames": {
+      "start": "46bbe5f2103a745232e58e0a4dfb9971acf23f3b",
+      "end": "cff950eed949e086db4ac18e6fcf5a2f1b14b7de"
+    }
+  },
+  "band-pull-apart": {
+    "name": "Band Pull-Apart",
+    "muscles": [
+      "shoulders",
+      "traps"
+    ],
+    "frames": {
+      "start": "8878d314a097bce56fcc1aec2d0e70ee9f293ab9",
+      "end": "c7ac8c56f88e3f1b6c82cf2cf1bfabc253ba3c37"
+    }
+  },
+  "band-row": {
+    "name": "Resistance Band Row",
+    "muscles": [
+      "back",
+      "lats"
+    ],
+    "frames": {
+      "start": "8320f3dcf9a8a931436aeefa4c9010bcb3a5724f",
+      "end": "2ddc248ef4405427b21c2c7f93c84806279a965b"
+    }
+  },
+  "banded-glute-bridge": {
+    "name": "Banded Glute Bridge",
+    "muscles": [
+      "glutes"
+    ],
+    "frames": {
+      "start": "4f16720d18c4dd92047863c3462fd866c7a2637a",
+      "end": "581fb373a579e9300bfcff1b12aad7abd853628a"
+    }
+  },
+  "biceps-curl": {
+    "name": "Biceps Curl",
+    "muscles": [
+      "biceps"
+    ],
+    "frames": {
+      "start": "7ad9c90db04587b5c1b09b71ed1a8e8267ef2b06",
+      "end": "e15a58ccef2f78e4daa1804cc4c27988a50f9c85"
+    }
+  },
+  "bird-dog": {
+    "name": "Bird Dog",
+    "muscles": [
+      "core",
+      "lower_back"
+    ],
+    "frames": {
+      "start": "0a1a952d63ff2d3acafb33538127a46a04f7543a",
+      "end": "400ffa4bf3522e3387ef76ae6f05febe9455d5df"
+    }
+  },
+  "bodyweight-squat": {
+    "name": "Bodyweight Squat",
+    "muscles": [
+      "quads",
+      "glutes"
+    ],
+    "frames": {
+      "start": "2f5a52380cdd1deea746a15afa678e2df15bb0ae",
+      "end": "e0ba5984264d5004d4a545d1b661039922623e9b"
+    }
+  },
+  "butterfly-stretch": {
+    "name": "Butterfly Stretch",
+    "muscles": [
+      "glutes"
+    ],
+    "frames": {
+      "hold": "c8f769f2e5c21436df202e1094b1f78bdb454597"
+    }
+  },
+  "cat-cow": {
+    "name": "Cat-Cow",
+    "muscles": [
+      "back"
+    ],
+    "frames": {
+      "start": "6687467c9cb934e4526e8a6b4fc5ed8b6f2e7fcd",
+      "end": "f49f7925d5cf691f5e01d1b2114c19cdc306fd1a"
+    }
+  },
+  "dead-bug": {
+    "name": "Dead Bug",
+    "muscles": [
+      "core"
+    ],
+    "frames": {
+      "start": "7f99c191cfa3ca810f51e2243d097d5d63db838b",
+      "end": "e267db45430f48808b940e14c9852d6e1f498e20"
+    }
+  },
+  "dumbbell-floor-press": {
+    "name": "Dumbbell Floor Press",
+    "muscles": [
+      "chest",
+      "triceps"
+    ],
+    "frames": {
+      "start": "72a082f6e7dd190e0f6c2c8f7baf1cae1cfa542f",
+      "end": "aaede7e04707ccadd5f1bb0cfad182529b88de56"
+    }
+  },
+  "dumbbell-row": {
+    "name": "Dumbbell Row",
+    "muscles": [
+      "back",
+      "lats"
+    ],
+    "frames": {
+      "start": "38b94b0914f5d438a378da88eecefe08228dca85",
+      "end": "8c36fa3fe371e37389079a1f3b494847b4889abb"
+    }
+  },
+  "dumbbell-shoulder-press": {
+    "name": "Dumbbell Shoulder Press",
+    "muscles": [
+      "shoulders",
+      "triceps"
+    ],
+    "frames": {
+      "start": "6d6f0073a339d3eaee235fd7f55ff59aceaa5b15",
+      "end": "071229be7a80db6fdb951e5cd716828956381f07"
+    }
+  },
+  "glute-bridge": {
+    "name": "Glute Bridge",
+    "muscles": [
+      "glutes"
+    ],
+    "frames": {
+      "start": "f6945e706c2bcd39f16bc09b494a8b97e9f7e4dc",
+      "end": "30dcffc016657ae67cd6018047a54cf5e80e1402"
+    }
+  },
+  "goblet-squat": {
+    "name": "Goblet Squat",
+    "muscles": [
+      "quads",
+      "glutes"
+    ],
+    "frames": {
+      "start": "f4b43abb8cafd94a40fe376be73793b5aee3633d",
+      "end": "2157a49066cba758c400905e175d609012247697"
+    }
+  },
+  "knee-plank": {
+    "name": "Knee Plank",
+    "muscles": [
+      "core"
+    ],
+    "frames": {
+      "hold": "981fbbad9a03e5964a2aca9c47142b85ee1e6431"
+    }
+  },
+  "knee-push-up": {
+    "name": "Knee Push-Up",
+    "muscles": [
+      "chest",
+      "triceps"
+    ],
+    "frames": {
+      "start": "9143abd77870cee301ebb1f1b1ea9c6041a28bd5",
+      "end": "2af081b15e950e123a9c4dcdd8824bfd84059329"
+    }
+  },
+  "marching-in-place": {
+    "name": "March in Place",
+    "muscles": [
+      "quads",
+      "hamstrings"
+    ],
+    "frames": {
+      "start": "d00778325ef0f2a3e40cf7fb44cab0bcbdeebf03",
+      "end": "a4840c3cb5fc948e6f306495da26237541524993"
+    }
+  },
+  "overhead-triceps-stretch": {
+    "name": "Overhead Triceps Stretch",
+    "muscles": [
+      "triceps"
+    ],
+    "frames": {
+      "hold": "fbcc26cd6678fb925441fd18940b58340606a5ae"
+    }
+  },
+  "plank": {
+    "name": "Plank",
+    "muscles": [
+      "core"
+    ],
+    "frames": {
+      "hold": "4c23e0a154f41116dd7494a657f7c6b9c59f4409"
+    }
+  },
+  "push-up": {
+    "name": "Push-Up",
+    "muscles": [
+      "chest",
+      "triceps"
+    ],
+    "frames": {
+      "start": "db2d24b074410fa001a9dd774ab84704081a1b07",
+      "end": "5d3a2259535e01076f3f585375c1d75f239f3709"
+    }
+  },
+  "seated-hamstring-stretch": {
+    "name": "Seated Hamstring Stretch",
+    "muscles": [
+      "hamstrings"
+    ],
+    "frames": {
+      "hold": "fac767ae6ce8ce14c9d4f0d20cac56469ad324da"
+    }
+  },
+  "seated-knee-extension": {
+    "name": "Seated Knee Extension",
+    "muscles": [
+      "quads"
+    ],
+    "frames": {
+      "start": "97f7ace0b278e8907685586819eff2eabb4de167",
+      "end": "6bab8ab880860d5ed37815e4919b5b805468a89c"
+    }
+  },
+  "shoulder-blade-squeezes": {
+    "name": "Shoulder Blade Squeezes",
+    "muscles": [
+      "traps",
+      "back"
+    ],
+    "frames": {
+      "start": "c93ac436d3b32996b87b86ec9e1361d65c28e167",
+      "end": "8bc19770e101b1fdd8954043d3d9728fd763ba9a"
+    }
+  },
+  "side-lying-leg-raise": {
+    "name": "Side-Lying Leg Raise",
+    "muscles": [
+      "glutes"
+    ],
+    "frames": {
+      "start": "719916c4a6b6585c40e912e8a6ffc62249cb073a",
+      "end": "f8db8328b1905834a9bb1594bb4652b330e517f4"
+    }
+  },
+  "standing-hamstring-curl": {
+    "name": "Standing Hamstring Curl",
+    "muscles": [
+      "hamstrings"
+    ],
+    "frames": {
+      "start": "eb5d52cfbddbc96d5924954256366de940044ca3",
+      "end": "b5326c154fa677e0e9372bc041579b9a10647a63"
+    }
+  },
+  "standing-hip-abduction": {
+    "name": "Standing Hip Abduction",
+    "muscles": [
+      "glutes"
+    ],
+    "frames": {
+      "start": "585f9a946c1c76e59ce5375588570f95254678f4",
+      "end": "cfa7324d564a85ef6917e5061f2a03e2b0915924"
+    }
+  },
+  "standing-quad-stretch": {
+    "name": "Standing Quad Stretch",
+    "muscles": [
+      "quads"
+    ],
+    "frames": {
+      "hold": "367571c929b3f1aef57bc1b55c27f26cbb5af7da"
+    }
+  },
+  "step-jack": {
+    "name": "Step Jack",
+    "muscles": [
+      "shoulders",
+      "glutes"
+    ],
+    "frames": {
+      "start": "ca9fb8d25b56a438cb26a71aa2d5461be9027709",
+      "mid": "abacc935cf1d61cdee0bd27c1d7d8b4f55d833fe",
+      "end": "0711a6eb74b386529cd6919738a7efcbe195d7ee"
+    }
+  },
+  "wall-calf-stretch": {
+    "name": "Wall Calf Stretch",
+    "muscles": [
+      "calves"
+    ],
+    "frames": {
+      "hold": "77b9bc8dc94c692349c6df37c0e7b6c54de8ad92"
+    }
+  },
+  "wall-push-up": {
+    "name": "Wall Push-Up",
+    "muscles": [
+      "chest",
+      "triceps"
+    ],
+    "frames": {
+      "start": "734480721dfcd605a9d1f8c322b5c9cc1ae56a80",
+      "end": "0b575e51f249bd6fabd278256fe82dbd38893240"
+    }
+  },
+  "wall-slides": {
+    "name": "Wall Slides",
+    "muscles": [
+      "shoulders"
+    ],
+    "frames": {
+      "start": "c4829a2fb00341c0ea114ca1ad537adbd4a3a15b",
+      "end": "a3a7e239ecca16edf109fef13012d0a296ebf84a"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+name: Day100
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: '0.12.8'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          uv python install 3.12
+          uv run --no-project --python 3.12 python scripts/init_env.py
+          npm install -g pnpm@11.25.0
+      - working-directory: backend
+        run: |
+          uv sync --frozen
+          uv run ruff check app tests
+          uv run alembic upgrade head
+          uv run alembic check
+          uv run pytest -q
+      - working-directory: frontend
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm typecheck
+          pnpm lint
+          pnpm build
+          pnpm exec playwright install --with-deps chromium
+      - run: |
+          docker compose config -q
+          docker compose up -d --build --wait --wait-timeout 180
+          docker compose exec -T backend alembic check
+          docker compose exec -T backend python - < scripts/verify_vector.py
+          export DEMO_PASSWORD="$(openssl rand -hex 18)"
+          docker compose exec -T -e DEMO_PASSWORD backend python -m app.seed
+          python scripts/init_console.py
+          export ADMIN_PASSWORD="$(sed -n '2p' .local/console.txt)"
+          export OPERATOR_PASSWORD="$(sed -n '2p' .local/operator.txt)"
+          cd frontend
+          pnpm e2e
+      - if: always()
+        run: docker compose down

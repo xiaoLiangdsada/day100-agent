@@ -1,0 +1,60 @@
+{
+  "id": "/",
+  "name": "Day100 · 百日行动",
+  "short_name": "Day100",
+  "description": "百日目标、每日行动、训练记录与 AI 助手",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#18674f",
+  "categories": [
+    "productivity",
+    "health",
+    "fitness"
+  ],
+  "icons": [
+    {
+      "src": "/icons/day100-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/day100-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/day100-1024.png",
+      "type": "image/png",
+      "sizes": "1024x1024",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/day100-maskable-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "AI 助手",
+      "url": "/assistant"
+    },
+    {
+      "name": "训练中心",
+      "url": "/training"
+    }
+  ]
+}

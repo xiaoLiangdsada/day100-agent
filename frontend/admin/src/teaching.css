@@ -1,0 +1,52 @@
+.teach-admin {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.teach-admin p {
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.teach-admin video {
+  width: min(680px, 100%);
+  display: block;
+  border-radius: 12px;
+  margin-top: 12px;
+}
+.teach-admin summary {
+  cursor: pointer;
+}
+.teach-facts,
+.teach-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.teach-facts span {
+  padding: 5px 10px;
+  border-radius: 7px;
+  background: #eff6f4;
+  color: #305852;
+  font-size: 13px;
+}
+.teach-materials {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(min(375px, 100%), 1fr));
+}
+.teach-materials label {
+  display: grid;
+  gap: 8px;
+}
+.teach-materials input,
+.teach-materials select {
+  max-width: 100%;
+  min-height: 40px;
+  padding: 8px;
+  border-radius: 7px;
+  border: 1px solid #d6e3df;
+}
+.teach-admin button:disabled {
+  opacity: 0.5;
+}

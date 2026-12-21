@@ -1,0 +1,64 @@
+# Optional HTTPS-only ingress. Uses existing day100-phone resources, without bootstrapping a database.
+name: day100-public
+services:
+  public-api:
+    image: day100-phone-backend:local
+    pull_policy: never
+    env_file: ../../.local/phone/.env
+    environment:
+      DATABASE_URL: postgresql+psycopg://day:${POSTGRES_PASSWORD:?}@postgres:5432/day100
+      DISPATCH: celery
+      REDIS_URL: redis://redis:6379/0
+      FORWARDED_ALLOW_IPS: '*'
+      ALLOWED_ORIGINS: ""
+      APP_ORIGINS: https://${PUBLIC_HOST:?}
+      ADMIN_ORIGINS: https://localhost.invalid
+      SECURE_COOKIE: "true"
+      STAFF_COOKIE: day100_mobile_console
+    command: ["uvicorn","app.main:app","--host","0.0.0.0","--port","8000","--no-access-log"]
+    volumes:
+      - courses:/courses
+      - ../../.local/feedback/vits-melo-tts-zh_en:/opt/melo:ro
+      - ../../frontend/app/public/lessons:/opt/lessons:ro
+      - ../../frontend/app/public/movements:/opt/movements:ro
+    networks: [phone]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request as u; u.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 4s
+      start_period: 30s
+      start_interval: 2s
+      retries: 5
+    logging: &logs
+      driver: local
+      options: {max-size: "5m", max-file: "2"}
+  public-edge:
+    image: nginx:1.28-alpine
+    environment:
+      PUBLIC_HOST: ${PUBLIC_HOST:?}
+      NGINX_ENVSUBST_FILTER: ^PUBLIC_HOST$
+    volumes:
+      - ./edge.conf.template:/etc/nginx/templates/default.conf.template:ro
+    networks:
+      phone: {}
+      link:
+        aliases: [day100-public-edge]
+    depends_on:
+      public-api: {condition: service_healthy}
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD-SHELL","nginx -t && wget -q --spider http://127.0.0.1:8081/"]
+      interval: 15s
+      timeout: 4s
+      start_interval: 2s
+      start_period: 12s
+      retries: 5
+    logging: *logs
+
+networks:
+  link: {external: true, name: day100-public-link}
+  phone: {external: true, name: day100-phone_default}
+volumes:
+  courses: {external: true, name: day100-phone_courses}
